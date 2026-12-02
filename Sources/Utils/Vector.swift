@@ -9,7 +9,7 @@ import Foundation
 
 
 public struct Vector2D: Hashable, AdditiveArithmetic, CustomStringConvertible {
-	public static var zero: Vector2D = Vector2D(x: 0, y: 0)
+	nonisolated(unsafe) public static var zero: Vector2D = Vector2D(x: 0, y: 0)
 	
 	public var x: Int
 	public var y: Int
