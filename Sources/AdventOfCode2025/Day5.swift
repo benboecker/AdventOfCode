@@ -119,3 +119,24 @@ extension MultiRange {
 		ranges = result
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day5 {
+
+	public static let example = Example(#"""
+		3-5
+		10-14
+		16-20
+		12-18
+
+		1
+		5
+		8
+		11
+		17
+		32
+		"""#)
+
+	public static let answers = Answers(example1: 3, example2: 14)
+}

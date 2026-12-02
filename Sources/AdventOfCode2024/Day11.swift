@@ -131,3 +131,12 @@ private extension [Int] {
 }
 
 
+// MARK: - Puzzle data
+extension Day11 {
+
+	public static let example = Example(#"""
+		125 17
+		"""#)
+
+	public static let answers = Answers(example1: 22)
+}

@@ -106,3 +106,14 @@ extension [Day9.Block] {
 		enumerated().reduce(0) { $0 + ($1.element.id ?? 0) * $1.offset }
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day9 {
+
+	public static let example = Example(#"""
+		2333133121414131402
+		"""#)
+
+	public static let answers = Answers(example1: 1928)
+}

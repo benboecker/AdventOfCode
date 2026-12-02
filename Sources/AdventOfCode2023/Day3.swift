@@ -170,3 +170,23 @@ private extension Day3 {
 		let positions: Set<Position>
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day3 {
+
+	public static let example = Example(#"""
+		467..114..
+		...*......
+		..35..633.
+		......#...
+		617*......
+		.....+.58.
+		..592.....
+		......755.
+		...$.*....
+		.664.598..
+		"""#)
+
+	public static let answers = Answers(example1: 4361, example2: 467835)
+}

@@ -56,3 +56,15 @@ private extension Day6 {
 		}
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day6 {
+
+	public static let example = Example(#"""
+		Time:      7  15   30
+		Distance:  9  40  200
+		"""#)
+
+	public static let answers = Answers(example1: 288, example2: 71503)
+}

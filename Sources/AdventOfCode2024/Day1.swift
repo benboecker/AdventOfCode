@@ -53,3 +53,19 @@ public struct Day1: Day {
 	}
 	
 }
+
+
+// MARK: - Puzzle data
+extension Day1 {
+
+	public static let example = Example(#"""
+		3   4
+		4   3
+		2   5
+		1   3
+		3   9
+		3   3
+		"""#)
+
+	public static let answers = Answers(example1: 11, example2: 31)
+}

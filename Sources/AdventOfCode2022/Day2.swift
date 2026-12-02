@@ -108,3 +108,16 @@ private enum Shape: Int {
 		}
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day2 {
+
+	public static let example = Example(#"""
+		A Y
+		B X
+		C Z
+		"""#)
+
+	public static let answers = Answers(example1: 15, example2: 12)
+}

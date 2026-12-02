@@ -86,3 +86,17 @@ fileprivate struct BatteryBank {
 		return Int(joltage) ?? 0
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day3 {
+
+	public static let example = Example(#"""
+		987654321111111
+		811111111111119
+		234234234234278
+		818181911112111
+		"""#)
+
+	public static let answers = Answers(example1: 357, example2: 3121910778619)
+}

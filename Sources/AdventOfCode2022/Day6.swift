@@ -40,3 +40,14 @@ public struct Day6: Day {
 		throw AdventError.generic("No solution found")
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day6 {
+
+	public static let example = Example(#"""
+		mjqjpqmgbljsphdztnvjfqwrcgsmlb
+		"""#)
+
+	public static let answers = Answers(example1: 7, example2: 19)
+}

@@ -44,3 +44,27 @@ public struct Day1: Day {
 			.formatted(.number.grouping(.never))
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day1 {
+
+	public static let example = Example(#"""
+		1000
+		2000
+		3000
+
+		4000
+
+		5000
+		6000
+
+		7000
+		8000
+		9000
+
+		10000
+		"""#)
+
+	public static let answers = Answers(example1: 24000, example2: 45000)
+}

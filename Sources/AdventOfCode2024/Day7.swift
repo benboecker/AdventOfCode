@@ -23,3 +23,24 @@ public struct Day7: Day {
 		""
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day7 {
+
+	public static let example = Example(#"""
+
+		....#.....
+		.........#
+		..........
+		..#.......
+		.......#..
+		..........
+		.#..^.....
+		........#.
+		#.........
+		......#...
+		"""#)
+
+	public static let answers = Answers()
+}

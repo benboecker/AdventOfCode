@@ -100,3 +100,23 @@ private extension Day1 {
 		}
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day1 {
+
+	public static let example = Example(#"""
+		L68
+		L30
+		R48
+		L5
+		R60
+		L55
+		L1
+		L99
+		R14
+		L82
+		"""#)
+
+	public static let answers = Answers(example1: 3, example2: 6)
+}

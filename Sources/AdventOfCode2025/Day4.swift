@@ -58,3 +58,23 @@ fileprivate extension Grid where Element == Bool {
 	}
 		
 }
+
+
+// MARK: - Puzzle data
+extension Day4 {
+
+	public static let example = Example(#"""
+		..@@.@@@@.
+		@@@.@.@.@@
+		@@@@@.@.@@
+		@.@@@@..@.
+		@@.@@@@.@@
+		.@@@@@@@.@
+		.@.@.@.@@@
+		@.@@@.@@@@
+		.@@@@@@@@.
+		@.@.@@@.@.
+		"""#)
+
+	public static let answers = Answers(example1: 13, example2: 43)
+}

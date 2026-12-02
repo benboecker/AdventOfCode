@@ -134,8 +134,7 @@ private extension Day7 {
 public enum Day7_Part2 { }
 
 public extension Day7_Part2 {
-	static func part2(input: [String]? = nil) -> Int {
-		let input = input ?? lines(in: "day7", bundle: .module)
+	static func part2(input: [String]) -> Int {
 		let hands = input.filter { !$0.isEmpty }.map { Hand(from: $0) }
 		let handsSorted = hands.sorted { $0 > $1}
 		let bids = handsSorted.enumerated().map { (hands.count - $0) * $1.bid }
@@ -263,3 +262,26 @@ private extension Day7_Part2 {
 	}
 }
 
+
+// MARK: - Puzzle data
+extension Day7 {
+
+	public static let example = Example(
+		part1: #"""
+			32T3K 765
+			T55J5 684
+			KK677 28
+			KTJJT 220
+			QQQJA 483
+			"""#,
+		part2: #"""
+			32T3K 765
+			T55J5 684
+			KK677 28
+			KTJJT 220
+			QQQJA 483
+			"""#
+	)
+
+	public static let answers = Answers(example1: 6440, example2: 5905)
+}

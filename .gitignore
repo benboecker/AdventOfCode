@@ -132,3 +132,6 @@ iOSInjectionProject/
 **/xcshareddata/WorkspaceSettings.xcsettings
 
 # End of https://www.toptal.com/developers/gitignore/api/swift,xcode,macos
+### Advent of Code ###
+# Puzzle inputs are personal and must not be published.
+/Inputs/

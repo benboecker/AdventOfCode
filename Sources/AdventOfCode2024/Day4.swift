@@ -149,3 +149,23 @@ private extension String {
 
 private extension [String] {
 }
+
+
+// MARK: - Puzzle data
+extension Day4 {
+
+	public static let example = Example(#"""
+		MMMSXXMASM
+		MSAMXMSMSA
+		AMXSXMAAMM
+		MSAMASMSMX
+		XMASAMXAMM
+		XXAMMXXAMA
+		SMSMSASXSS
+		SAXAMASAAA
+		MAMMMXMMMM
+		MXMXAXMASX
+		"""#)
+
+	public static let answers = Answers(example1: 18, example2: 9)
+}

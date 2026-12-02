@@ -85,3 +85,19 @@ extension String.Element {
 	}
 	private var characters: String { "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" }
 }
+
+
+// MARK: - Puzzle data
+extension Day3 {
+
+	public static let example = Example(#"""
+		vJrwpWtwJgWrhcsFMMfFFhFp
+		jqHRNqRjqzjGDLGLrsFMfFZSrLrFZsSL
+		PmmdzqPrVvPwwTWBwg
+		wMqvLMZHhHMvwLHjbvcjnnSBnvTQFn
+		ttgJtRGJQctTZtZT
+		CrZsJsPPZsGzwwsLwLmpwMDw
+		"""#)
+
+	public static let answers = Answers(example1: 157, example2: 70)
+}

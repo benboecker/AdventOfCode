@@ -68,3 +68,19 @@ private extension Day10 {
 }
 
 
+// MARK: - Puzzle data
+extension Day10 {
+
+	public static let example = Example(#"""
+		89010123
+		78121874
+		87430965
+		96549874
+		45678903
+		32019012
+		01329801
+		10456732
+		"""#)
+
+	public static let answers = Answers(example1: 36, example2: 81)
+}

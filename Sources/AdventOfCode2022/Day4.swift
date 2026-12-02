@@ -65,3 +65,19 @@ fileprivate struct IDRange: Equatable {
 		!range.indexSet.intersection(indexSet).isEmpty
 	}
 }
+
+
+// MARK: - Puzzle data
+extension Day4 {
+
+	public static let example = Example(#"""
+		2-4,6-8
+		2-3,4-5
+		5-7,7-9
+		2-8,3-7
+		6-6,4-6
+		2-6,4-8
+		"""#)
+
+	public static let answers = Answers(example1: 2, example2: 4)
+}

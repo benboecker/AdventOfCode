@@ -105,3 +105,17 @@ fileprivate struct Problem {
 	}
 	
 }
+
+
+// MARK: - Puzzle data
+extension Day6 {
+
+	public static let example = Example(#"""
+		123 328  51 64 
+		 45 64  387 23 
+		  6 98  215 314
+		*   +   *   +  
+		"""#)
+
+	public static let answers = Answers(example1: 4277556, example2: 3263827)
+}
