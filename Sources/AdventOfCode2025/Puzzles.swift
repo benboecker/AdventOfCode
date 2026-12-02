@@ -11,5 +11,6 @@ public enum Puzzles {
 		4: Day4.self,
 		5: Day5.self,
 		6: Day6.self,
+		7: Day7.self,
 	]
 }
